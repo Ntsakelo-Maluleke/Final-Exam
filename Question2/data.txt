@@ -1,0 +1,15 @@
+PRODUCT SALES REPORT
+****************************************
+PRODUCT SALES REPORT
+****************************************
+           Q1         Q2         Q3        
+Year 1     300        150        170       
+Year 2     250        200        600       
+****************************************
+Total Sales: 1670
+Average Sales: 278.33
+Sales Over Limit: 1
+Sales Under Limit: 5
+Products Processed: 2
+
+****************************************
